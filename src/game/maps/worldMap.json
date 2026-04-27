@@ -1,0 +1,155 @@
+{
+  "start": { "x": 0, "z": 0, "floor": 0 },
+  "tiles": [
+    { "x": -3, "z": -3, "floor": 0, "tileType": "grass" },
+    { "x": -2, "z": -3, "floor": 0, "tileType": "grass" },
+    { "x": -1, "z": -3, "floor": 0, "tileType": "grass" },
+    { "x": 0, "z": -3, "floor": 0, "tileType": "grass" },
+    { "x": 1, "z": -3, "floor": 0, "tileType": "grass" },
+    { "x": 2, "z": -3, "floor": 0, "tileType": "grass" },
+    { "x": 3, "z": -3, "floor": 0, "tileType": "grass" },
+
+    { "x": -3, "z": -2, "floor": 0, "tileType": "grass" },
+    { "x": -2, "z": -2, "floor": 0, "tileType": "grass" },
+    { "x": -1, "z": -2, "floor": 0, "tileType": "grass" },
+    { "x": 0, "z": -2, "floor": 0, "tileType": "path" },
+    { "x": 1, "z": -2, "floor": 0, "tileType": "grass" },
+    { "x": 2, "z": -2, "floor": 0, "tileType": "grass" },
+    { "x": 3, "z": -2, "floor": 0, "tileType": "grass" },
+
+    { "x": -3, "z": -1, "floor": 0, "tileType": "grass" },
+    { "x": -2, "z": -1, "floor": 0, "tileType": "grass" },
+    { "x": -1, "z": -1, "floor": 0, "tileType": "grass" },
+    { "x": 0, "z": -1, "floor": 0, "tileType": "path" },
+    { "x": 1, "z": -1, "floor": 0, "tileType": "grass" },
+    { "x": 2, "z": -1, "floor": 0, "tileType": "grass" },
+    { "x": 3, "z": -1, "floor": 0, "tileType": "grass" },
+
+    { "x": -3, "z": 0, "floor": 0, "tileType": "path" },
+    { "x": -2, "z": 0, "floor": 0, "tileType": "path" },
+    { "x": -1, "z": 0, "floor": 0, "tileType": "path" },
+    { "x": 0, "z": 0, "floor": 0, "tileType": "stone" },
+    { "x": 1, "z": 0, "floor": 0, "tileType": "path" },
+    { "x": 2, "z": 0, "floor": 0, "tileType": "path" },
+    { "x": 3, "z": 0, "floor": 0, "tileType": "stairsDown" },
+
+    { "x": -3, "z": 1, "floor": 0, "tileType": "stairsUp" },
+    { "x": -2, "z": 1, "floor": 0, "tileType": "grass" },
+    { "x": -1, "z": 1, "floor": 0, "tileType": "grass" },
+    { "x": 0, "z": 1, "floor": 0, "tileType": "grass" },
+    { "x": 1, "z": 1, "floor": 0, "tileType": "grass" },
+    { "x": 2, "z": 1, "floor": 0, "tileType": "grass" },
+    { "x": 3, "z": 1, "floor": 0, "tileType": "grass" },
+
+    { "x": -3, "z": 2, "floor": 0, "tileType": "grass" },
+    { "x": -2, "z": 2, "floor": 0, "tileType": "grass" },
+    { "x": -1, "z": 2, "floor": 0, "tileType": "grass" },
+    { "x": 0, "z": 2, "floor": 0, "tileType": "grass" },
+    { "x": 1, "z": 2, "floor": 0, "tileType": "grass" },
+    { "x": 2, "z": 2, "floor": 0, "tileType": "grass" },
+    { "x": 3, "z": 2, "floor": 0, "tileType": "grass" },
+
+    { "x": -3, "z": 3, "floor": 0, "tileType": "grass" },
+    { "x": -2, "z": 3, "floor": 0, "tileType": "grass" },
+    { "x": -1, "z": 3, "floor": 0, "tileType": "grass" },
+    { "x": 0, "z": 3, "floor": 0, "tileType": "grass" },
+    { "x": 1, "z": 3, "floor": 0, "tileType": "grass" },
+    { "x": 2, "z": 3, "floor": 0, "tileType": "grass" },
+    { "x": 3, "z": 3, "floor": 0, "tileType": "grass" },
+
+    { "x": -2, "z": -2, "floor": -1, "tileType": "caveFloor" },
+    { "x": -1, "z": -2, "floor": -1, "tileType": "caveFloor" },
+    { "x": 0, "z": -2, "floor": -1, "tileType": "caveFloor" },
+    { "x": 1, "z": -2, "floor": -1, "tileType": "caveFloor" },
+    { "x": 2, "z": -2, "floor": -1, "tileType": "caveFloor" },
+
+    { "x": -2, "z": -1, "floor": -1, "tileType": "caveFloor" },
+    { "x": -1, "z": -1, "floor": -1, "tileType": "caveFloor" },
+    { "x": 0, "z": -1, "floor": -1, "tileType": "caveFloor" },
+    { "x": 1, "z": -1, "floor": -1, "tileType": "caveFloor" },
+    { "x": 2, "z": -1, "floor": -1, "tileType": "caveFloor" },
+
+    { "x": -2, "z": 0, "floor": -1, "tileType": "caveFloor" },
+    { "x": -1, "z": 0, "floor": -1, "tileType": "caveFloor" },
+    { "x": 0, "z": 0, "floor": -1, "tileType": "stairsUp" },
+    { "x": 1, "z": 0, "floor": -1, "tileType": "caveFloor" },
+    { "x": 2, "z": 0, "floor": -1, "tileType": "caveFloor" },
+
+    { "x": -2, "z": 1, "floor": -1, "tileType": "caveFloor" },
+    { "x": -1, "z": 1, "floor": -1, "tileType": "caveFloor" },
+    { "x": 0, "z": 1, "floor": -1, "tileType": "caveFloor" },
+    { "x": 1, "z": 1, "floor": -1, "tileType": "caveFloor" },
+    { "x": 2, "z": 1, "floor": -1, "tileType": "caveFloor" },
+
+    { "x": -2, "z": 2, "floor": -1, "tileType": "caveFloor" },
+    { "x": -1, "z": 2, "floor": -1, "tileType": "caveFloor" },
+    { "x": 0, "z": 2, "floor": -1, "tileType": "caveFloor" },
+    { "x": 1, "z": 2, "floor": -1, "tileType": "caveFloor" },
+    { "x": 2, "z": 2, "floor": -1, "tileType": "caveFloor" },
+
+    { "x": -2, "z": -2, "floor": 1, "tileType": "mountain" },
+    { "x": -1, "z": -2, "floor": 1, "tileType": "mountain" },
+    { "x": 0, "z": -2, "floor": 1, "tileType": "mountain" },
+    { "x": 1, "z": -2, "floor": 1, "tileType": "mountain" },
+    { "x": 2, "z": -2, "floor": 1, "tileType": "mountain" },
+
+    { "x": -2, "z": -1, "floor": 1, "tileType": "mountain" },
+    { "x": -1, "z": -1, "floor": 1, "tileType": "mountain" },
+    { "x": 0, "z": -1, "floor": 1, "tileType": "mountain" },
+    { "x": 1, "z": -1, "floor": 1, "tileType": "mountain" },
+    { "x": 2, "z": -1, "floor": 1, "tileType": "mountain" },
+
+    { "x": -2, "z": 0, "floor": 1, "tileType": "mountain" },
+    { "x": -1, "z": 0, "floor": 1, "tileType": "mountain" },
+    { "x": 0, "z": 0, "floor": 1, "tileType": "stairsDown" },
+    { "x": 1, "z": 0, "floor": 1, "tileType": "mountain" },
+    { "x": 2, "z": 0, "floor": 1, "tileType": "mountain" },
+
+    { "x": -2, "z": 1, "floor": 1, "tileType": "mountain" },
+    { "x": -1, "z": 1, "floor": 1, "tileType": "mountain" },
+    { "x": 0, "z": 1, "floor": 1, "tileType": "mountain" },
+    { "x": 1, "z": 1, "floor": 1, "tileType": "mountain" },
+    { "x": 2, "z": 1, "floor": 1, "tileType": "mountain" },
+
+    { "x": -2, "z": 2, "floor": 1, "tileType": "mountain" },
+    { "x": -1, "z": 2, "floor": 1, "tileType": "mountain" },
+    { "x": 0, "z": 2, "floor": 1, "tileType": "mountain" },
+    { "x": 1, "z": 2, "floor": 1, "tileType": "mountain" },
+    { "x": 2, "z": 2, "floor": 1, "tileType": "mountain" }
+  ],
+  "objects": [
+    { "id": "tree-01", "kind": "tree", "x": -2, "z": -1, "floor": 0 },
+    { "id": "house-01", "kind": "house", "x": 2, "z": 2, "floor": 0, "rotation": 0.35 },
+    { "id": "post-01", "kind": "post", "x": 1, "z": 0, "floor": 0 },
+    { "id": "rock-01", "kind": "rock", "x": 1, "z": -2, "floor": 0 },
+    { "id": "flower-01", "kind": "flower", "x": -1, "z": 2, "floor": 0 },
+    { "id": "rock-02", "kind": "rock", "x": 1, "z": 1, "floor": -1 },
+    { "id": "post-02", "kind": "post", "x": 0, "z": 1, "floor": 1 }
+  ],
+  "transitions": [
+    {
+      "id": "surface-to-cave",
+      "kind": "stairsDown",
+      "from": { "x": 3, "z": 0, "floor": 0 },
+      "to": { "x": 0, "z": 0, "floor": -1 }
+    },
+    {
+      "id": "cave-to-surface",
+      "kind": "stairsUp",
+      "from": { "x": 0, "z": 0, "floor": -1 },
+      "to": { "x": 3, "z": 0, "floor": 0 }
+    },
+    {
+      "id": "surface-to-overlook",
+      "kind": "stairsUp",
+      "from": { "x": -3, "z": 1, "floor": 0 },
+      "to": { "x": 0, "z": 0, "floor": 1 }
+    },
+    {
+      "id": "overlook-to-surface",
+      "kind": "stairsDown",
+      "from": { "x": 0, "z": 0, "floor": 1 },
+      "to": { "x": -3, "z": 1, "floor": 0 }
+    }
+  ]
+}
